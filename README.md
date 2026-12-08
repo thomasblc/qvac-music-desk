@@ -121,8 +121,7 @@ door gets a ceiling and the expert door becomes a second product.
    a rule in the system prompt was measured being ignored. See the next section.
 3. **No standing paragraphs in the UI.** Explanation goes in a `title` on a help glyph, in a
    placeholder, or nowhere. The app once carried 229 words of grey body copy and the controls were
-   hard to find. The rest of the front-end rules live in `.claude/skills/ui-ux-bible/SKILL.md` in
-   the monorepo, and the ones that are measurable are enforced: four type sizes (11, 12, 14, 16),
+   hard to find. The rest of the front-end rules live in my own UI checklist, and the ones that are measurable are enforced: four type sizes (11, 12, 14, 16),
    spacing only from `4 8 12 16 24 32`, three radii, every text at 4.5:1 or better, every target
    24px or bigger, no internal identifier on screen, and one primary action per state.
 4. **Verify a model file by size, not by name.** An interrupted download leaves a short file under
@@ -214,8 +213,8 @@ Two things that a static read of the code will not catch, and both have bitten:
 - **Click the primary flow.** Deleting an element breaks the code that wrote to it: a purge of
   standing paragraphs removed a hint element, the handler behind **Write the sheet** still set its
   `textContent`, and the button died silently while every screenshot still looked right.
-- **Measure the audio, do not describe it.** `test/sdk-release-lab/0.17/tempo.mjs` and
-  `structure.mjs` in the QVAC monorepo report tempo lock and loudness spread with no dependencies,
+- **Measure the audio, do not describe it.** Two small scripts in my local workspace (`tempo.mjs` and
+  `structure.mjs`) report tempo lock and loudness spread with no dependencies,
   which is how the caption rules above were checked rather than asserted.
 
 There is no test suite. Verification here is a browser and the measurement scripts: an interrupted

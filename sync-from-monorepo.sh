@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The working copy lives in the QVAC monorepo at test/37-music-desk. This pulls
+# The working copy lives in my local workspace. This pulls
 # it in, minus everything that must not ship, and leaves the commit to you.
 set -euo pipefail
 SRC="${1:-$HOME/src/music-desk}"
